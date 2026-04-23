@@ -7,20 +7,10 @@ This is my coursework submission for 5COSC022W Client-Server Architectures at th
 
 ```
 src/main/java/com/smartcampus/
+-smartcampusapi.resource/
+  -JakartaEE8Resource.java
 - application/
   - SmartCampusApp.java
-- model/
-  - Room.java
-  - Sensor.java
-  - SensorReading.java
-  - ErrorResponse.java
-- store/
-  - DataStore.java
-- resource/
-  - DiscoveryResource.java
-  - RoomResource.java
-  - SensorResource.java
-  - SensorReadingResource.java
 - exception/
   - RoomNotEmptyException.java
   - LinkedResourceNotFoundException.java
@@ -34,6 +24,18 @@ src/main/java/com/smartcampus/
   - BadRequestExceptionMapper.java
   - GlobalExceptionMapper.java
   - LoggingFilter.java
+- model/
+  - ErrorResponse.java
+  - Room.java
+  - Sensor.java
+  - SensorReading.java
+- resource/
+  - DiscoveryResource.java
+  - RoomResource.java
+  - SensorResource.java
+  - SensorReadingResource.java
+- store/
+  - DataStore.java
 src/main/webapp/WEB-INF/
 - web.xml
 ```
